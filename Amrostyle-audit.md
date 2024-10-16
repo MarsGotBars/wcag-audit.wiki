@@ -30,3 +30,5 @@ Ja, als de burger menu uitgeklapt is, dan kun je erdoorheen tabben
 Zie bovenste stuk
 ### Custom controls have associated labels
 Voor sommige stukken wel, maar grotendeels zijn het er vrij weinig.
+### Custom controls have aria roles
+Staan er niet in.
