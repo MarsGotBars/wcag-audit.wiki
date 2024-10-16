@@ -29,6 +29,6 @@ Ja, als de burger menu uitgeklapt is, dan kun je erdoorheen tabben
 ### Offscreen content is hidden from assistive technology
 Zie bovenste stuk
 ### Custom controls have associated labels
-Staan er maar 4 van in.
+Geen controls maar er staan wel labels op 4 elementen
 ### Custom controls have aria roles
 Staan er niet in.
